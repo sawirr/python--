@@ -1,0 +1,6 @@
+Matematica: 7
+Practicas de lenguaje: 9
+Biologia: 5.5
+Educacion fisica: 10
+Historia: 8
+Musica: 7
